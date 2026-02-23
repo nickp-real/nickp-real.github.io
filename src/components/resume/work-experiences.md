@@ -2,7 +2,7 @@
 
 ### [SmartSoftAsia Co,. Ltd](https://www.smartsoftasia.com)
 
-### Web Developer | May 2024 - Present
+### Full-Stack Developer | May 2024 - Present
 
 - Migrate a legacy PHP-based travel management system to a full-stack Next.js application, redesigned the UI, and refactored backend logic and database interactions for better maintainability and performance.
 - Developed and maintained ERP applications for factory resource management and data visualization using Next.js 14, Prisma, and PostgreSQL.
