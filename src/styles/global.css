@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-background: #282c34;
+  --color-bar: #22262d;
+  --color-app-black: #282c34;
+  --color-app-white: #abb2bf;
+  --color-app-red: #e06c75;
+  --color-app-green: #98c379;
+  --color-app-yellow: #e5c07b;
+  --color-app-blue: #61afef;
+  --color-app-magenta: #c678dd;
+  --color-app-cyan: #56b6c2;
+  --color-br-app-white: #c8cdd5;
+  --color-br-app-red: #e9969d;
+  --color-br-app-green: #b3d39c;
+  --color-br-app-yellow: #edd4a6;
+  --color-br-app-blue: #8fc6f4;
+  --color-br-app-magenta: #d7a1e7;
+  --color-br-app-cyan: #7bc6d0;
+
+  --font-resume: Arial
+}
+
+@layer base {
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
