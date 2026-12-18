@@ -4,7 +4,7 @@
 
 ### Full-Stack Developer | May 2024 - Present
 
-- Migrate a legacy PHP-based travel management system to a full-stack Next.js application, redesigned the UI, and refactored backend logic and database interactions for better maintainability and performance.
+- Used AI to help migrate a legacy PHP-based travel management system to a full-stack Next.js application, redesigned the UI, and refactored backend logic and database interactions for better maintainability and performance.
 - Developed and maintained ERP applications for factory resource management and data visualization using Next.js 14, Prisma, and PostgreSQL.
 - Built a full-stack AI chat application using Next.js 15, implementing frontend features and integrating backend Chat APIs.
 - Built a wine inventory ERP system with barcode scanning and XLSX import/export, handling backend logic and database design using Drizzle ORM and PostgreSQL.
